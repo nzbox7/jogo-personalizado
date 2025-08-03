@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic</title>
+    <link href="style.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+    <div class="game">
+        <div class="score"><br>Pulos: <span id="counter">0</span> | Pontos: <span id="score">0</span></div>
+        <div class="background-scroll"></div>
+        <img src="inimigo.gif" class="inimigo">
+        <img src="sonic.gif" class="sonic">
+        <div class="game-over-screen">
+            <h2>Game Over</h2>
+            <p>Total de pulos: <span id="final-score">0</span></p>
+            <p>Pontuação: <span id="final-points">0</span></p>
+            <button onclick="restartGame()">Jogar Novamente</button>
+        </div>
+        <div class="win-screen">
+            <h2>Você Venceu!</h2>
+            <p>Pontuação final: <span id="win-score">0</span></p>
+            <button onclick="restartGame()">Jogar Novamente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.game {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 810px;
+    border-bottom: 40px solid rgb(24, 114, 4);
+    margin: 0px auto;
+    background: linear-gradient(#0a2985, #38497e);
+}
+
+.background-scroll {
+    position: absolute;
+    width: 200%;
+    height: 100%;
+    background-image: url('background.png');
+    background-repeat: repeat-x;
+    animation: backgroundScroll 15s linear infinite;
+}
+
+@keyframes backgroundScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.inimigo {
+    position: absolute;
+    width: 130px;
+    bottom: -18px;
+    animation: tubo_animacao 1s infinite linear;
+}
+
+@keyframes tubo_animacao {
+    from {
+        right: -10%;
+    }
+
+    to {
+        right: 100%;
+    }
+}
+
+.sonic {
+    width: 150px;
+    position: absolute;
+    bottom: 0px;
+}
+.game-over{
+    width: 150px;
+}
+.pular{
+    animation: sonic_animacao 700ms ease-out;
+}
+@keyframes sonic_animacao{
+    0%{bottom: 0;}
+    40%{bottom: 150px;}
+    50%{bottom: 150px;}
+    60%{bottom: 150px;}
+    100%{bottom: 0px;}
+}
+.game-over-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    z-index: 100;
+}
+
+.game-over-screen h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #ff0000;
+}
+
+.game-over-screen p {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.game-over-screen button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: linear-gradient(#0a2985, #253e88);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.game-over-screen button:hover {
+    background-color: #45a049;
+}
+.score{
+    height: 50px;
+    text-align: center;
+}
+.win-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    z-index: 100;
+}
+
+.win-screen h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #4CAF50;
+}
+
+.win-screen p {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.win-screen button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: linear-gradient(#0a2985, #253e88);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.win-screen button:hover {
+    background-color: #45a049;
+}
